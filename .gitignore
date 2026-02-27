@@ -1,0 +1,39 @@
+# Maven build output
+target/
+
+# Maven wrapper jar (keep properties/config, ignore the binary if downloaded)
+!.mvn/wrapper/maven-wrapper.jar
+
+# Develocity generated workspace metadata
+.mvn/.develocity/
+
+# IntelliJ IDEA — volatile/local files (shared config already tracked)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/aws.xml
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Spring Boot
+HELP.md
