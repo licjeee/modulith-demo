@@ -1,6 +1,5 @@
 package com.demo.ecommerce;
 
-import com.demo.ecommerce.order.Order;
 import com.demo.ecommerce.order.OrderManagement;
 
 import org.junit.jupiter.api.Test;
@@ -14,7 +13,7 @@ class ApplicationIntegrationTests {
 
     @Test
     void completesOrder() throws Exception {
-        orders.complete(new Order());
+        orders.complete(1L, 1);
         Thread.sleep(2000);
     }
 }

@@ -23,7 +23,7 @@ class DemoSchedulerConfig {
         this.incompletePublications = incompletePublications;
     }
 
-    @Scheduled(fixedDelay = 50_000)
+    //@Scheduled(fixedDelay = 50_000)
     void replayIncompletePublications() {
         LOG.info("[DEMO] Checking for incomplete event publications to replay…");
         incompletePublications.resubmitIncompletePublicationsOlderThan(Duration.ZERO);

@@ -25,9 +25,7 @@ class EventPublicationRegistryTests {
     @Test
     void leavesPublicationIncompleteForFailingListener(Scenario scenario) throws Exception {
 
-        var order = new Order();
-
-        scenario.stimulate(() -> orders.complete(order))
+        scenario.stimulate(() -> orders.complete(1L, 1))
                 .andWaitForStateChange(listener::getEx)
                 .andVerify(__ -> {
                     assertThat(registry.findIncompletePublications()).hasSize(1);

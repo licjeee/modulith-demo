@@ -13,11 +13,9 @@ class OrderIntegrationTests {
 
     @Test
     void publishesOrderCompletion(Scenario scenario) {
-        var order = new Order();
-
-        scenario.stimulate(() -> orders.complete(order))
+        scenario.stimulate(() -> orders.complete(1L, 1))
                 .andWaitForEventOfType(OrderCompleted.class)
-                .matchingMappedValue(OrderCompleted::orderId, order.getId())
+                .matchingMappedValue(OrderCompleted::productId, 1L)
                 .toArrive();
     }
 }
